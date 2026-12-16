@@ -1,0 +1,36 @@
+{
+  "url": "http://127.0.0.1:8080/",
+  "viewports": {
+    "desktop": {
+      "width": 1280,
+      "height": 800,
+      "status": 200,
+      "title": "藍線文法",
+      "hasCanvas": false,
+      "bodyTextLen": 400,
+      "bodyTextHash": "d72cc45687d6d10dc4c2fe678126a65415b286e6ef6c7996ee920ccdbd6f4829",
+      "bodyTextPrefix": "藍線文法 會考英文 線路 單字 搶分 國中教育會考 · 英文 沿著一條線，把文法走完。 十一個文法站、292 個會考單字、20 ",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/app-builder-preview.png"
+    },
+    "mobile": {
+      "width": 390,
+      "height": 844,
+      "status": 200,
+      "title": "藍線文法",
+      "hasCanvas": false,
+      "bodyTextLen": 395,
+      "bodyTextHash": "ac9e3e97c8991247e87c559f8902dc1fc7ed62bb5d53324f333992cb5ec493ba",
+      "bodyTextPrefix": "藍線文法 國中教育會考 · 英文 沿著一條線，把文法走完。 十一個文法站、292 個會考單字、20 題搶分。讀完一小節就做一題，",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/app-builder-preview-mobile.png"
+    }
+  },
+  "brandWarnings": [],
+  "authWarnings": [],
+  "verdictFile": "/workspace/screenshots/app-builder-preview.json"
+}

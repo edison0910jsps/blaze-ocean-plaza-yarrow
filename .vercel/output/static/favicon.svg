@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" role="img" aria-label="藍線文法">
+  <rect width="32" height="32" rx="7" fill="#F3EFE6"/>
+  <rect x="3" y="13.5" width="26" height="5" rx="2.5" fill="#0E6B66"/>
+  <circle cx="16" cy="16" r="7.25" fill="#F3EFE6"/>
+  <circle cx="16" cy="16" r="4.6" fill="#0E6B66"/>
+</svg>
